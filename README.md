@@ -58,11 +58,11 @@ Packages  too many browser tabs
 <table>
   <tr>
     <td><b>Programming Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,c,cpp,js&theme=dark" alt="Python, C, C++, JavaScript"></td>
+    <td><img src="https://skillicons.dev/icons?i=python,java,c,cpp,php,js&theme=dark" alt="Python, Java, C, C++, PHP, JavaScript"></td>
   </tr>
   <tr>
     <td><b>Web Development</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS, JavaScript"></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,php&theme=dark" alt="HTML, CSS, JavaScript, PHP"></td>
   </tr>
   <tr>
     <td><b>Database</b></td>
